@@ -52,7 +52,7 @@ export function HeroSection() {
             </div>
 
             {/* Botão principal de agendamento pelo WhatsApp */}
-            <div className="mt-6 flex w-full flex-col items-start gap-2.5">
+            <div className="mt-6 flex w-full flex-col items-start">
               <a
                 href={BRAND_CONFIG.whatsappUrl}
                 target="_blank"
@@ -66,11 +66,6 @@ export function HeroSection() {
                 <WhatsAppIcon className="relative h-5 w-5 shrink-0 text-[#080808]" />
                 <span className="relative">AGENDE SEU HORÁRIO PELO WHATSAPP</span>
               </a>
-
-              <p className="text-xs tracking-wide text-zinc-400">
-                WhatsApp oficial <span aria-hidden="true">·</span>{' '}
-                <span className="tabular-nums text-zinc-300">{BRAND_CONFIG.whatsappDisplay}</span>
-              </p>
             </div>
           </motion.div>
 
