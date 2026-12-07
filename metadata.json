@@ -1,0 +1,6 @@
+{
+  "name": "Mara Barber — Barbearia desde 1990",
+  "description": "Tradição, qualidade e cuidado em cada detalhe. Barbearia masculina na Pituba, Salvador – BA. Agende seu horário pelo WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
